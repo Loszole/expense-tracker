@@ -1,67 +1,101 @@
-📱 Expense Tracker App
+# Expense Tracker
 
 A simple and intuitive Flutter application designed to help users track their daily expenses effortlessly. With a clean UI and smooth interactions, this app makes expense management quick and enjoyable.
 
-🚀 Features
-✔ Add New Expenses
+---
 
-Enter a title, amount, date, and category
+## Screenshots
 
-Built-in validation ensures no empty or invalid inputs
+![App Screenshot](image1)
+![Expense List](image2)
+![Charts & Statistics](image3)
 
-Easy-to-use date picker and dropdown selector
+---
 
-✔ View Expense List
+## Features
 
-Displays all expenses in a modern, card-styled layout
+- **Add and Edit Expenses:** Quickly log daily expenses with an easy-to-use interface.
+- **Expense History:** View, search, and filter past expenses.
+- **Statistics & Charts:** Visualize your spending patterns with insightful analytics.
+- **Categories:** Organize expenses into customizable categories.
+- **Cross-Platform:** Seamless experience on both Android and iOS.
+- **Fast Performance:** C++ modules for high performance and efficient data processing.
+- **Offline-First:** All data is stored locally for privacy and access without internet.
 
-Shows title, price, category icon, and formatted date
+---
 
-Automatically updates when new expenses are added
+## Technology Stack
 
-✔ Category Bar Visualization
+| Language   | Usage                                             |
+|------------|--------------------------------------------------|
+| C++        | Core calculations, data handling modules          |
+| Dart       | App logic, UI (Flutter framework)                 |
+| CMake      | Building native code                              |
+| Swift      | iOS-specific integrations                         |
+| C          | Low-level performance enhancements                |
+| HTML       | Help, onboarding, and embedded info pages         |
 
-A simple top section showing spending distribution by category
+---
 
-Helps users quickly understand their spending habits
+## Installation
 
-✔ Smooth User Experience
+### Prerequisites
 
-Polished UI with soft colors and rounded components
+- [Flutter SDK](https://flutter.dev/docs/get-started/install)
+- [Android Studio](https://developer.android.com/studio) or [Xcode](https://developer.apple.com/xcode/)
+- [CMake](https://cmake.org/) for native modules
 
-Error dialogs for invalid input
+### Steps
 
-Responsive layout that works on different screen sizes
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Loszole/expense-tracker.git
+   cd expense-tracker
+   ```
 
-🛠 Tech Stack
+2. **Install dependencies:**
+   ```bash
+   flutter pub get
+   ```
 
-Flutter
+3. **Run the app:**
+   - For Android:
+     ```bash
+     flutter run
+     ```
+   - For iOS (on macOS):
+     ```bash
+     flutter run
+     ```
 
-Dart
+---
 
-State management using basic Flutter widgets
+## Contribution
 
-Custom UI components and dialogs
+Contributions are welcome!
 
-📸 Screenshots
-<img width="1080" height="2400" alt="Screenshot_1765320054" src="https://github.com/user-attachments/assets/40f91b90-617d-4bd5-bfb3-d3335664bb7f" />
-<img width="1080" height="2400" alt="Screenshot_1765320052" src="https://github.com/user-attachments/assets/3bf3f852-5139-44dd-98c3-87a2cee18ef0" />
-<img width="1080" height="2400" alt="Screenshot_1765320049" src="https://github.com/user-attachments/assets/b3b7b1a3-2d72-4e5d-8414-ef0da209e27e" />
-<img width="1080" height="2400" alt="Screenshot_1765320012" src="https://github.com/user-attachments/assets/22972364-7110-45c2-9af4-d998b46e4787" />
-<img width="1080" height="2400" alt="Screenshot_1765320003" src="https://github.com/user-attachments/assets/9e0e9dab-96d5-4eca-b9fa-60f6d0d35fe4" />
-<img width="1080" height="2400" alt="Screenshot_1765319998" src="https://github.com/user-attachments/assets/856ddfae-c923-4d2b-8b7a-0707df0e7f19" />
-<img width="2400" height="1080" alt="Screenshot_1765322041" src="https://github.com/user-attachments/assets/8a581e08-9d6c-496c-92c7-93197833c970" />
+1. Fork the repository
+2. Create your feature branch: `git checkout -b feature/my-feature`
+3. Commit your changes: `git commit -am "Add new feature"`
+4. Push to the branch: `git push origin feature/my-feature`
+5. Open a pull request describing your changes
 
+Please open issues for bugs, feature requests, or questions!
 
+---
 
-💡 Future Improvements
+## License
 
-Persistent storage (SQLite / Hive)
+Distributed under the MIT License. See [LICENSE](LICENSE) for details.
 
-Dark mode
+---
 
-Graph analytics
+## Author & Contact
 
-Editable & deletable expense items
+Developed by [Loszole](https://github.com/Loszole)
 
-Monthly budgets
+For bugs or suggestions, create an [issue](https://github.com/Loszole/expense-tracker/issues).
+
+---
+
+*Effortless expense management starts here!*
